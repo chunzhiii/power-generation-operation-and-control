@@ -1,0 +1,10 @@
+pyomo>=6.9.3
+highspy>=1.7
+numpy
+matplotlib
+jupyterlab
+# For the test suite only:
+pytest
+nbclient
+nbformat
+ipykernel
